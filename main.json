@@ -1,0 +1,27 @@
+{
+    "BOT_TOKEN": "8347642461:AAG45xdXjy6IarzG04UoffrPpEUNG2GF1DQ",
+    "AUTHORIZED_USER_ID": 7232603993,
+    "CONFIG_VERSION": 2,
+    "COMMANDS": [
+        {
+            "command": "/start",
+            "description": "Visualizza l'elenco dei comandi disponibili e le informazioni di configurazione."
+        },
+        {
+            "command": "/process",
+            "description": "Ottiene una lista dei processi attivi e la invia come file .txt."
+        },
+        {
+            "command": "/screenshot",
+            "description": "Acquisisce uno screenshot del desktop attivo e lo invia. (Necessita di agente in Sessione Utente)."
+        },
+        {
+            "command": "/get",
+            "description": "Scarica un file specificato. Uso: /get C:/path/to/file.ext"
+        },
+        {
+            "command": "$cmd",
+            "description": "Esegue un comando CMD/Shell. Uso: $tasklist (output troncato o inviato come file)."
+        }
+    ]
+}
